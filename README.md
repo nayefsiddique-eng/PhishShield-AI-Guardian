@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/obsidian-banner.svg" alt="PHISHSHIELD — Browser-based phishing defense" width="100%"/>
+</p>
+
 # 🛡️ PhishShield: AI-Powered Anti-Phishing System
 
 **Chrome Extension (Manifest V3) & Multi-Layer ML Phishing Detection Backend**
