@@ -10,9 +10,25 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/backend-FastAPI-009688.svg)](https://fastapi.tiangolo.com/)
 [![scikit-learn](https://img.shields.io/badge/ML-Random%20Forest-F7931E.svg)](https://scikit-learn.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **PhishShield** is an AI-powered browser extension and real-time backend API designed to detect phishing URLs and malicious domain spoofing attempts across three defense layers: Machine Learning classification, Heuristic signal inspection, and WHOIS domain age validation.
+
+---
+
+<!-- portfolio-project-index -->
+## Engineering at a glance
+
+*Browser defense · URL classification · Layered risk signals*
+
+| Observe | Classify | Warn |
+| :--- | :--- | :--- |
+| Capture browser navigation and page signals. [Source](content.js) | Combine URL-model features, heuristics and domain checks. [Source](server.py) | Present risk information through the extension interface. [Source](popup) |
+
+**Explore the repository**
+
+[Extension manifest](manifest.json) · [Training code](train_model.py) · [Model report](phish_report.txt) · [Tests](tests) · [Packaging scripts](scripts)
+
+**Verification and scope:** Review the [model report](phish_report.txt) and [browser verification tests](tests). A URL classifier is a decision-support layer, not a guarantee that a site is safe.
 
 ---
 
@@ -158,7 +174,7 @@ PhishShield-AI-Guardian/
 
 ## 📜 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+The README identifies the intended MIT license; a standalone license file is not included in this checkout. Confirm the applicable terms before redistribution.
 
 ### Local API tests and data handling
 
